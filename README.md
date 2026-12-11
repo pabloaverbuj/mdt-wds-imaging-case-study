@@ -1,7 +1,8 @@
-# Lite-Touch Windows 11 PXE Imaging — MDT + WDS 
+# Lite-Touch Windows 11 PXE Imaging — MDT + WDS
 
-> Case study de un pipeline de masterización de Windows 11 Pro con **Microsoft Deployment Toolkit + WDS/PXE** 
-El objetivo era montar dentro de la infraestructura local una solución sin costes adicionales para desplegar masivamente los endpoints garantizando que pasen de bare metal machines a endpoints gestionados y asegurados.
+> Case study de un pipeline de masterización de Windows 11 Pro con **Microsoft Deployment Toolkit + WDS/PXE**.
+
+El objetivo era montar, dentro de la infraestructura local y sin costos adicionales, una solución para desplegar endpoints de forma masiva, llevándolos de equipos bare metal a endpoints gestionados y asegurados.
 
 ![status](https://img.shields.io/badge/status-producci%C3%B3n-green)
 ![OS](https://img.shields.io/badge/target-Windows%2011%20Pro-0078D6)
@@ -302,4 +303,4 @@ Cuando WinRM (5985) y DCOM (135) están cerrados en el firewall del server, el c
 
 ## Licencia
 
-MIT
+MIT. Ver [LICENSE](LICENSE).
